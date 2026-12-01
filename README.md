@@ -8,7 +8,7 @@ Final Year Computer Science Engineering Student | Cybersecurity learner
 
 - 🎓 Final Year **B.E. Computer Science Engineering** Student
 - 💻 Passionate about **HTML,CSS,JavaScript Basics,java Basics**
-- 🧠 Solved **100+ LeetCode Problems**
+- 🧠 Solved **100+ realworld Problems**
 - 🚀 quietly growing interest in Cybersecurity.
 - 📫 Email: **madhuerappa2005@gmail.com**
 - 
