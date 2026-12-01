@@ -7,7 +7,7 @@ Final Year Computer Science Engineering Student | Cybersecurity learner
 ## 🚀 About Me
 
 - 🎓 Final Year **B.E. Computer Science Engineering** Student
-- 💻 Passionate about **HTML,CSS,Java Basics,java BAsics**
+- 💻 Passionate about **HTML,CSS,Java Basics,java Basics**
 - 🧠 Solved **100+ LeetCode Problems**
 - 🚀 quietly growing interest in Cybersecurity.
 - 📫 Email: **madhuerappa2005@gmail.com**
@@ -19,10 +19,10 @@ Final Year Computer Science Engineering Student | Cybersecurity learner
 
 ### Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white)
 
 ### Tools
